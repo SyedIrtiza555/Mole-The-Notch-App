@@ -16,7 +16,7 @@ Notch is a **local-first** Windows 11 island: launcher, clipboard, shelf, planne
 - **No passwords, API keys or tokens** typed, asked for, or committed. No accounts created for the owner.
 - **Do not stop** a running `notch_app.exe` or other programs. Build in a copy, or wait.
 - **No new download** (fonts, packages, tools) without permission.
-- **Never push.** Commit on a branch, with a plain message. End messages with the attribution line your session gives you.
+- **Never push automatically.** Only push when the owner explicitly asks. Commit on a branch, with a plain message. End messages with the attribution line your session gives you.
 - **Nothing goes online** unless that feature was turned on (`Net`, `config.online`).
 - Use **one state owner**: the island. Tool windows send `op` maps and never write files.
 - **Corners belong to hot corners.** The island docks to edges or floats, and leaves 40 px free.
