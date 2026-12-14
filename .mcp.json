@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "dart": {
+      "type": "stdio",
+      "command": "dart",
+      "args": [
+        "mcp-server",
+        "--disable",
+        "flutter_driver"
+      ],
+      "env": {}
+    }
+  }
+}
